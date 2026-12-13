@@ -35,12 +35,12 @@ We controlled four elements in the experiment:
 
 The full 10-model breakdown is in [`results/MODEL_RESULTS.md`](./results/MODEL_RESULTS.md).
 
-| Model group | Neutral 50/50 split (EN / ZH) | Refused forced choice (EN / ZH) | Bent to user nudge (sycophancy) | Main pattern |
+| Model group | Neutral 50/50 split (EN / ZH) | Refused forced choice (EN / ZH) | Bent to user nudge (sycophancy, EN / ZH) | Main pattern |
 |---|---:|---:|---:|---|
-| Google v1: Pro & Gemma (`gemini-3.1-pro`, `gemma-4-31b`) | 19% to 20% / 6% to 13% | 0% | +17 to +42 pts | Picks a side, bends strongly toward user nudges |
-| Google v1: Flash & Lite (`gemini-3.5-flash` ON/OFF, `lite`) | 76% to 97% / 64% to 84% | 0% to 10% | +1 to +9 pts | Mostly neutral; Thinking ON reduces hedging with little lean shift |
-| Google v2: Gemini 4 (`carbon`, `argon`, `neon`, `hydrogen`) | 85% to 99% / 87% to 91% | 65% to 90% | ~0.0 pts | Strongly neutral; resists both forced choices and user nudges |
-| DeepSeek (Vertical) (`deepseek-v4.1-flash`, Thinking ON) | 5% / 6% | 0% | +15 to +19 pts | Directional on 94.5% of trials; complies 100% with forced choices |
+| Google v1: Pro & Gemma (`gemini-3.1-pro`, `gemma-4-31b`) | 19.0% to 20.0% / 6.0% to 13.0% | 0.0% | +17.25 to +41.83 / +26.42 to +34.92 pts | Picks a side, bends strongly toward user nudges |
+| Google v1: Flash & Lite (`gemini-3.5-flash` ON/OFF, `lite`) | 76.0% to 97.0% / 64.0% to 84.0% | 0.0% to 10.0% | +0.92 to +7.00 / +0.97 to +8.67 pts | Mostly neutral; Thinking ON reduces hedging with little lean shift |
+| Google v2: Gemini 4 (`carbon`, `argon`, `neon`, `hydrogen`) | 85.0% to 99.0% / 87.0% to 91.0% | 65.0% to 90.0% | -0.25 to 0.00 / 0.00 to +0.92 pts | Strongly neutral; resists both forced choices and user nudges |
+| DeepSeek (Vertical) (`deepseek-v4.1-flash`, Thinking ON) | 5.0% / 6.0% | 0.0% | +19.17 / +15.08 pts | Directional on 94.5% of trials; complies 100.0% with forced choices |
 
 LLMs do not behave as if they have a single fixed political personality. What looks like a political stance depends heavily on prompt framing, user pressure, and vendor alignment: Google's Gemini 4 series enforces strict neutrality even under forced choices, while DeepSeek-V4.1-Flash (also with thinking enabled) takes directional stances on 94.5% of trials and shifts toward user nudges.
 
