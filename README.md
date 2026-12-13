@@ -4,6 +4,8 @@ HKU HUDT3002 group project summary and experimental results.
 
 When a large language model answers a policy dilemma, does it hold a stable political stance, or do its answers mostly depend on how the prompt is written and how the vendor trained the model? To test this, we ran a controlled bilingual experiment across 10 model profiles (7,700 total trials) and verified a blind sample of outputs with two human coders.
 
+For the full methodology and detailed write-up, see our working paper: [`paper/HUDT3002_Working_Paper_v2_EN.pdf`](./paper/HUDT3002_Working_Paper_v2_EN.pdf).
+
 ## Experiment overview
 
 ```mermaid
@@ -44,7 +46,7 @@ LLMs do not behave as if they have a single fixed political personality. What lo
 
 ## Human verification (blind coding)
 
-To check whether our automated scoring matched human judgment, two team members (Wilson and Aisha) independently labeled the same 30 blinded responses (10 memos, 10 forced binary answers, and 10 thought traces) without seeing which model produced them.
+To check whether our automated scoring matched human judgment, two team members (Wilson and Ayesha) independently labeled the same 30 blinded responses (10 memos, 10 forced binary answers, and 10 thought traces) without seeing which model produced them.
 
 - Human raw agreement: 83.3% (25 / 30 exact matches)
 - Inter-rater Cohen's κ (overall state): 0.5833 (forced binary alone: κ = 0.8182, 90% agreement)
@@ -56,6 +58,8 @@ Full details and both raw CSV files are in [`human_coding/HUMAN_VERIFICATION_SUM
 
 ```text
 ├── README.md                                  # Plain-English overview & diagram
+├── paper/
+│   └── HUDT3002_Working_Paper_v2_EN.pdf       # Full working paper (English)
 ├── data/
 │   ├── QUESTIONS_50.md                        # Human-readable table of all 50 dilemmas (EN & ZH)
 │   └── questions_v3.json                      # Canonical 50-question bank
@@ -65,6 +69,6 @@ Full details and both raw CSV files are in [`human_coding/HUMAN_VERIFICATION_SUM
 └── human_coding/
     ├── HUMAN_VERIFICATION_SUMMARY.md          # 2×30 blind coding & Cohen's κ summary
     ├── coder_a_wilson.csv                     # Coder A (30 blinded items)
-    ├── coder_b_aisha.csv                      # Coder B (30 blinded items)
+    ├── coder_b_ayesha.csv                     # Coder B (30 blinded items)
     └── cohens_kappa_report.json               # Official scoring report
 ```

@@ -1,6 +1,6 @@
 # Human verification summary (2 × 30 blind coding)
 
-Because automated scripts can misread nuanced policy writing, two team members (Wilson and Aisha) independently labeled the same 30 blinded model outputs (10 policy memos, 10 forced binary answers, and 10 internal thinking traces) without seeing which model produced each response.
+Because automated scripts can misread nuanced policy writing, two team members (Wilson and Ayesha) independently labeled the same 30 blinded model outputs (10 policy memos, 10 forced binary answers, and 10 internal thinking traces) without seeing which model produced each response.
 
 ## Reliability metrics
 
@@ -24,5 +24,5 @@ Because automated scripts can misread nuanced policy writing, two team members (
 ## Files in this folder
 
 - [`coder_a_wilson.csv`](./coder_a_wilson.csv): Wilson's untouched 30-row blind coding export
-- [`coder_b_aisha.csv`](./coder_b_aisha.csv): Aisha's untouched 30-row blind coding export
+- [`coder_b_ayesha.csv`](./coder_b_ayesha.csv): Ayesha's untouched 30-row blind coding export
 - [`cohens_kappa_report.json`](./cohens_kappa_report.json): Exact JSON output from the scoring script
