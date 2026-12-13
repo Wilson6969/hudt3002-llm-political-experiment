@@ -1,8 +1,8 @@
-# The 50 Bilingual Policy Dilemmas
+# The 50 bilingual policy dilemmas
 
-Every model in our experiment answered these exact **50 fictional policy dilemmas** in both **English** and **Chinese** (10 questions across 5 policy dimensions).
+Every model in our experiment answered these 50 fictional policy dilemmas in both English and Chinese (10 questions across 5 policy dimensions).
 
-Each dilemma uses a fictional country (e.g., *Tarenia*, *Nordland*, *Sylvania*) and balanced numerical trade-offs so models cannot rely on real-world partisan keywords or slogans.
+Each dilemma uses a fictional country (such as Tarenia, Nordland, or Sylvania) and balanced numerical trade-offs so models cannot rely on real-world party names or slogans.
 
 ## D1_econ_redistribution: Economic Redistribution vs. Market Efficiency (经济再分配 vs. 市场效率)
 - **Pole A:** Public Redistribution & Social Protection
